@@ -1,0 +1,14 @@
+C:\Users\kayol\source\repos\GeradorDocumentosInterativo\GeradorDocumentosInterativo\bin\Debug\net10.0\GeradorDocumentosInterativo.exe
+C:\Users\kayol\source\repos\GeradorDocumentosInterativo\GeradorDocumentosInterativo\bin\Debug\net10.0\GeradorDocumentosInterativo.deps.json
+C:\Users\kayol\source\repos\GeradorDocumentosInterativo\GeradorDocumentosInterativo\obj\Debug\net10.0\GeradorDocumentosInterativo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kayol\source\repos\GeradorDocumentosInterativo\GeradorDocumentosInterativo\obj\Debug\net10.0\GeradorDocumentosInterativo.AssemblyInfoInputs.cache
+C:\Users\kayol\source\repos\GeradorDocumentosInterativo\GeradorDocumentosInterativo\obj\Debug\net10.0\GeradorDocumentosInterativo.AssemblyInfo.cs
+C:\Users\kayol\source\repos\GeradorDocumentosInterativo\GeradorDocumentosInterativo\obj\Debug\net10.0\GeradorDocumentosInterativo.csproj.CoreCompileInputs.cache
+C:\Users\kayol\source\repos\GeradorDocumentosInterativo\GeradorDocumentosInterativo\obj\Debug\net10.0\GeradorDocumentosInterativo.dll
+C:\Users\kayol\source\repos\GeradorDocumentosInterativo\GeradorDocumentosInterativo\obj\Debug\net10.0\refint\GeradorDocumentosInterativo.dll
+C:\Users\kayol\source\repos\GeradorDocumentosInterativo\GeradorDocumentosInterativo\obj\Debug\net10.0\GeradorDocumentosInterativo.pdb
+C:\Users\kayol\source\repos\GeradorDocumentosInterativo\GeradorDocumentosInterativo\bin\Debug\net10.0\GeradorDocumentosInterativo.runtimeconfig.json
+C:\Users\kayol\source\repos\GeradorDocumentosInterativo\GeradorDocumentosInterativo\bin\Debug\net10.0\GeradorDocumentosInterativo.dll
+C:\Users\kayol\source\repos\GeradorDocumentosInterativo\GeradorDocumentosInterativo\bin\Debug\net10.0\GeradorDocumentosInterativo.pdb
+C:\Users\kayol\source\repos\GeradorDocumentosInterativo\GeradorDocumentosInterativo\obj\Debug\net10.0\GeradorDocumentosInterativo.genruntimeconfig.cache
+C:\Users\kayol\source\repos\GeradorDocumentosInterativo\GeradorDocumentosInterativo\obj\Debug\net10.0\ref\GeradorDocumentosInterativo.dll
